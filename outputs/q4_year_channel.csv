@@ -1,0 +1,7 @@
+fiscal_year,channel,orders,aov,units_per_order,lines_per_order
+FY2018,Internet,2459,3079.48,1.0,1.0
+FY2019,Internet,3483,1765.27,1.26,1.26
+FY2020,Internet,21717,720.07,2.47,2.47
+FY2018,Reseller,739,22041.19,29.62,11.45
+FY2019,Reseller,1255,22248.34,62.92,17.27
+FY2020,Reseller,1802,20111.26,63.0,17.05

@@ -1,0 +1,636 @@
+rnk,reseller,country_region,revenue,cum_pct_of_resellers,cum_pct_of_revenue
+1,Brakes and Gears,United States,877107.19,0.16,1.09
+2,Excellent Riding Supplies,United States,853849.18,0.31,2.15
+3,Vigorous Exercise Company,Canada,841908.77,0.47,3.2
+4,Totes & Baskets Company,United States,816755.58,0.63,4.21
+5,Retail Mall,Canada,799277.9,0.79,5.21
+6,Corner Bicycle Supply,Canada,787773.04,0.94,6.19
+7,Outdoor Equipment Store,United States,746317.53,1.1,7.11
+8,Thorough Parts and Repair Services,United States,740985.83,1.26,8.03
+9,"Health Spa, Limited",Canada,730798.71,1.42,8.94
+10,Fitness Toy Store,United States,727272.65,1.57,9.85
+11,Latest Sports Equipment,United States,724299.64,1.73,10.75
+12,First Bike Store,United States,711864.76,1.89,11.63
+13,Great Bikes,United States,700803.79,2.05,12.5
+14,Farthermost Bike Shop,United States,693502.49,2.2,13.37
+15,Field Trip Store,United States,671618.03,2.36,14.2
+16,Metropolitan Equipment,France,643745.9,2.52,15.0
+17,Eastside Department Store,United States,636226.47,2.68,15.79
+18,The Gear Store,United States,618616.13,2.83,16.56
+19,Sheet Metal Manufacturing,United States,617340.46,2.99,17.33
+20,Top Sports Supply,Canada,602559.89,3.15,18.08
+21,Modular Cycle Systems,United States,586524.95,3.31,18.81
+22,Golf and Cycle Store,United States,585516.43,3.46,19.53
+23,Registered Cycle Store,France,580222.33,3.62,20.25
+24,Permanent Finish Products,United States,577089.57,3.78,20.97
+25,Reasonable Bicycle Sales,United States,572035.11,3.94,21.68
+26,Metropolitan Bicycle Supply,United Kingdom,559620.95,4.09,22.38
+27,Larger Cycle Shop,United States,537528.1,4.25,23.05
+28,Closeout Boutique,United States,536546.12,4.41,23.71
+29,Westside Plaza,United States,534956.28,4.57,24.38
+30,Friendly Bike Shop,United States,532224.76,4.72,25.04
+31,Riders Company,United States,519411.36,4.88,25.69
+32,Resale Services,United States,492362.76,5.04,26.3
+33,Rewarding Activities Company,Canada,482738.7,5.2,26.9
+34,Mail-Order Outlet,United States,477957.27,5.35,27.49
+35,Bulk Discount Store,United Kingdom,474401.85,5.51,28.08
+36,Leather Seat Factory,Canada,472819.05,5.67,28.67
+37,Tenth Bike Store,Canada,458373.19,5.83,29.24
+38,Mountain Bike Center,United States,456739.47,5.98,29.81
+39,eCommerce Bikes,United States,446013.53,6.14,30.36
+40,Rural Cycle Emporium,Canada,443861.82,6.3,30.91
+41,Safe Cycles Shop,United States,443316.11,6.46,31.46
+42,Roadway Bicycle Supply,France,436921.66,6.61,32.01
+43,Tread Industries,United States,431991.55,6.77,32.54
+44,Bike Dealers Association,United States,429050.87,6.93,33.08
+45,Sturdy Toys,United States,427890.84,7.09,33.61
+46,Small Bike Shop,United States,424512.7,7.24,34.14
+47,Better Bike Shop,United States,422706.6,7.4,34.66
+48,Extraordinary Bike Works,United States,418436.53,7.56,35.18
+49,Sales and Supply Company,United States,416702.73,7.72,35.7
+50,Original Bicycle Supply Company,Canada,416653.48,7.87,36.22
+51,Fashionable Bikes and Accessories,United States,415310.55,8.03,36.73
+52,Preferred Bikes,United States,413054.82,8.19,37.25
+53,Racing Sales and Service,France,409287.8,8.35,37.76
+54,Hardware Components,United States,408483.45,8.5,38.26
+55,Seventh Bike Store,United States,402108.47,8.66,38.76
+56,Real Sporting Goods,United States,399011.95,8.82,39.26
+57,Rapid Bikes,Canada,397553.27,8.98,39.75
+58,Paint Supply,United States,395867.27,9.13,40.25
+59,New and Used Bicycles,United States,395413.13,9.29,40.74
+60,Lease-a-Bike Shop,United States,394260.69,9.45,41.23
+61,Good Bike Shop,United States,392784.6,9.61,41.72
+62,Red Bicycle Company,Canada,392495.88,9.76,42.2
+63,Perfect Toys,France,391040.59,9.92,42.69
+64,Sure & Reliable Sporting Goods,United States,387118.35,10.08,43.17
+65,Sundry Sporting Goods,Canada,384394.02,10.24,43.65
+66,Area Bike Accessories,United States,380454.03,10.39,44.12
+67,Catalog Store,United States,373658.47,10.55,44.59
+68,Trailblazing Sports,United States,372146.73,10.71,45.05
+69,Advanced Bike Components,United States,361999.06,10.87,45.5
+70,Eastside Sporting Goods,United States,357708.77,11.02,45.94
+71,Casual Bicycle Store,United States,357052.94,11.18,46.39
+72,Rally Master Company Inc,United States,355141.98,11.34,46.83
+73,Bicycle Merchandise Warehouse,United States,354805.25,11.5,47.27
+74,Prosperous Tours,United Kingdom,354607.33,11.65,47.71
+75,Many Bikes Store,United States,349342.11,11.81,48.14
+76,Camping and Sports Store,Canada,343349.78,11.97,48.57
+77,Quantity Discounts,United States,338939.2,12.13,48.99
+78,Global Bike Retailers,Germany,337756.73,12.28,49.41
+79,Exhilarating Cycles,United States,336401.66,12.44,49.83
+80,Rally Day Mall,United States,334662.99,12.6,50.25
+81,Citywide Service and Repair,Canada,325022.91,12.76,50.65
+82,Action Bicycle Specialists,United Kingdom,321752.84,12.91,51.05
+83,Getaway Inn,France,320221.55,13.07,51.45
+84,General Supplies,Canada,318177.59,13.23,51.84
+85,Number 1 Supply,United States,316323.81,13.39,52.24
+86,Affordable Sports Equipment,United States,311446.43,13.54,52.62
+87,Uttermost Bike Shop,United Kingdom,309675.84,13.7,53.01
+88,Futuristic Sport Distributors,United States,309077.41,13.86,53.39
+89,Commerce Bicycle Specialists,United Kingdom,302043.77,14.02,53.77
+90,Metro Metals Co.,United Kingdom,299985.2,14.17,54.14
+91,Retail Sales and Service,United States,299530.49,14.33,54.51
+92,Genial Bike Associates,United States,294389.81,14.49,54.88
+93,Chic Department Stores,United States,293829.19,14.65,55.25
+94,Noiseless Gear Company,United States,293610.72,14.8,55.61
+95,Twelfth Bike Store,Canada,292234.85,14.96,55.97
+96,Grand Discount Store,United States,292229.54,15.12,56.34
+97,Finer Riding Supplies,Canada,290158.93,15.28,56.7
+98,Serious Cycles,Canada,289489.2,15.43,57.06
+99,Immediate Repair Shop,United States,288827.11,15.59,57.42
+100,Separate Parts Corporation,United States,286972.09,15.75,57.77
+101,Fashionable Department Stores,United States,286645.14,15.91,58.13
+102,Bike Boutique,United States,284876.07,16.06,58.48
+103,Initial Bike Company,United States,284305.63,16.22,58.84
+104,Favorite Toy Distributor,France,283745.88,16.38,59.19
+105,Riding Cycles,United Kingdom,282701.32,16.54,59.54
+106,World of Bikes,United States,278568.57,16.69,59.89
+107,Satin Finish Company,United States,278412.8,16.85,60.23
+108,Primary Bike Distributors,Canada,278198.22,17.01,60.58
+109,Great Bicycle Supply,United States,276526.4,17.17,60.92
+110,Bicycle Lines Distributors,United States,274395.55,17.32,61.26
+111,Nearby Cycle Shop,United Kingdom,273185.89,17.48,61.6
+112,Best Cycle Store,Germany,272052.23,17.64,61.94
+113,Custom Accessories Company,Canada,269007.3,17.8,62.28
+114,Frugal Bike Shop,United States,268660.8,17.95,62.61
+115,Commercial Sporting Goods,United States,268209.29,18.11,62.94
+116,Fun Times Club,United States,268166.05,18.27,63.28
+117,Extended Bike Sales,United States,261522.33,18.43,63.6
+118,General Cycle Storehouse,Canada,261429.77,18.58,63.93
+119,Fitness Sport Boutique,United States,258976.68,18.74,64.25
+120,Spare Parts Co.,France,253972.86,18.9,64.56
+121,Family Cycle Store,Canada,250219.28,19.06,64.88
+122,Valuable Bike Parts Company,United States,249378.68,19.21,65.19
+123,Bikes and Motorbikes,Canada,249295.55,19.37,65.5
+124,"Fabrikam Inc., West",United States,248368.82,19.53,65.8
+125,Professional Cycle Store,United States,247900.77,19.69,66.11
+126,Downtown Hotel,United States,243014.55,19.84,66.41
+127,Glossy Bikes,United States,239853.12,20.0,66.71
+128,Valley Toy Store,Canada,234957.32,20.16,67.0
+129,Metro Cycle Shop,United States,231593.64,20.31,67.29
+130,Swift Cycles,United States,228419.95,20.47,67.58
+131,Every Bike Shop,United States,223285.39,20.63,67.85
+132,Nationwide Supply,Australia,221169.78,20.79,68.13
+133,Wheelsets Storehouse,United States,220888.85,20.94,68.4
+134,Next Door Cycles,Germany,220496.69,21.1,68.68
+135,Another Bicycle Company,United States,216653.62,21.26,68.95
+136,Running and Cycling Gear,United States,215977.96,21.42,69.22
+137,Vintage Sport Boutique,United States,213752.0,21.57,69.48
+138,Juvenile Sports Equipment,United States,212208.84,21.73,69.74
+139,Spa and Exercise Outfitters,France,209695.15,21.89,70.01
+140,Rugged Bikes,United States,208802.87,22.05,70.26
+141,Outstanding Cycles,United States,204203.37,22.2,70.52
+142,Instruments and Parts Company,United Kingdom,201888.66,22.36,70.77
+143,Active Life Toys,Canada,200013.37,22.52,71.02
+144,Odometers and Accessories Company,Canada,197801.06,22.68,71.26
+145,Amalgamated Parts Shop,Germany,197327.59,22.83,71.51
+146,Farthest Bike Store,Canada,196449.44,22.99,71.75
+147,Tiny Bike Boutique,United States,194423.14,23.15,72.0
+148,Consolidated Sales,United States,193708.6,23.31,72.24
+149,Scooters and Bikes Store,United States,193258.67,23.46,72.48
+150,Technical Parts Manufacturing,United States,187114.2,23.62,72.71
+151,Excellent Bikes,Germany,186217.07,23.78,72.94
+152,Sleek Bikes,United States,185859.6,23.94,73.17
+153,Brightwork Company,United States,184846.24,24.09,73.4
+154,Front Runner Bikes,United States,184837.33,24.25,73.63
+155,Bicycle Outfitters,United States,182730.25,24.41,73.86
+156,Extreme Riding Supplies,United States,182025.06,24.57,74.08
+157,Immense Manufacturing Company,United States,181062.71,24.72,74.31
+158,Elite Bikes,United States,179831.35,24.88,74.53
+159,Stock Parts and Supplies,United States,178066.65,25.04,74.75
+160,Journey Sporting Goods,United States,175502.16,25.2,74.97
+161,Convenient Sales and Service,United States,173228.29,25.35,75.19
+162,Finer Parts Shop,United States,172227.73,25.51,75.4
+163,Petroleum Products Distributors,Canada,169212.22,25.67,75.61
+164,Unified Sports Company,United States,165815.33,25.83,75.82
+165,Honest Repair Service,United States,163851.89,25.98,76.02
+166,Outdoor Sports Supply,United States,162313.29,26.14,76.22
+167,Travel Sports,United States,161109.37,26.3,76.42
+168,Global Plaza,United States,158899.15,26.46,76.62
+169,Traditional Department Stores,United States,158171.48,26.61,76.82
+170,Exhibition Showroom,United Kingdom,156957.17,26.77,77.01
+171,Industrial Supplies,United States,154826.71,26.93,77.21
+172,Sports Sales and Rental,United States,154348.99,27.09,77.4
+173,Functional Store South,Germany,153764.35,27.24,77.59
+174,National Manufacturing,Canada,153402.37,27.4,77.78
+175,Raw Materials Inc,United States,153310.58,27.56,77.97
+176,Trusted Catalog Store,United States,151331.06,27.72,78.16
+177,Metro Bike Mart,United States,149121.22,27.87,78.34
+178,Rich Department Store,Australia,148996.51,28.03,78.53
+179,Capable Sales and Service,United States,148837.69,28.19,78.71
+180,Year-Round Sports,United States,148659.27,28.35,78.9
+181,Authorized Bike Sales and Rental,United States,148588.05,28.5,79.08
+182,Roadway Bike Emporium,United States,148098.29,28.66,79.27
+183,Ultimate Bicycle Company,France,147963.79,28.82,79.45
+184,Utilitarian Sporting Goods,United States,147887.68,28.98,79.63
+185,Bike Experts,United States,147784.21,29.13,79.82
+186,Steel Inc.,France,147554.83,29.29,80.0
+187,Sports Merchandise,United States,147421.75,29.45,80.18
+188,Executive Gift Store,United States,146256.57,29.61,80.37
+189,Leading Sales & Repair,United States,146233.56,29.76,80.55
+190,Gears and Parts Company,Australia,145407.74,29.92,80.73
+191,Budget Toy Store,Australia,145380.13,30.08,80.91
+192,Bold Bike Accessories,United States,144735.22,30.24,81.09
+193,Mercantile Outlet,Canada,144602.58,30.39,81.27
+194,Work and Play Association,United States,144109.87,30.55,81.45
+195,Grand Industries,Canada,141941.65,30.71,81.63
+196,Downhill Bicycle Specialists,United Kingdom,141834.27,30.87,81.8
+197,Sparkling Paint and Finishes,United States,140874.51,31.02,81.98
+198,Valley Bicycle Specialists,United States,140130.84,31.18,82.15
+199,First Cycle Store,United States,138868.3,31.34,82.32
+200,Vast Bike Sales and Rental,United States,138840.84,31.5,82.5
+201,Go-cart and Bike Specialists,United States,138416.15,31.65,82.67
+202,Qualified Sales and Repair Services,United States,137715.85,31.81,82.84
+203,Pretty Bikes and Toys,France,132838.37,31.97,83.0
+204,Rodeway Bike Store,Germany,132143.71,32.13,83.17
+205,Classic Cycle Store,United States,131724.32,32.28,83.33
+206,Safe Toys,United States,131600.94,32.44,83.5
+207,Next-Door Bike Store,United States,131102.98,32.6,83.66
+208,Front Sporting Goods,United States,130949.09,32.76,83.82
+209,Worthwhile Activity Store,United States,130597.78,32.91,83.98
+210,Consolidated Messenger,Canada,128376.11,33.07,84.14
+211,Fourth Bike Store,United States,126693.24,33.23,84.3
+212,Up-To-Date Sports,Canada,125793.8,33.39,84.46
+213,Designated Distributors,Canada,125357.04,33.54,84.61
+214,Guaranteed Sales and Service,United States,124961.23,33.7,84.77
+215,Ultimate Bike Shop,United States,122360.66,33.86,84.92
+216,Underglaze and Finish Company,United States,120639.54,34.02,85.07
+217,Elemental Sporting Goods,United States,120347.32,34.17,85.22
+218,Closest Bicycle Store,United Kingdom,117491.42,34.33,85.37
+219,Educational Services,Germany,117328.46,34.49,85.51
+220,"Fabrikam Inc., East",Germany,116553.24,34.65,85.66
+221,Helmets and Cycles,Australia,116300.95,34.8,85.8
+222,Kickstands and Accessories Company,United States,115533.28,34.96,85.95
+223,Cycle Parts and Accessories,Australia,115085.64,35.12,86.09
+224,Retail Sporting Equipment,United States,114294.43,35.28,86.23
+225,Fitness Supplies,United States,112900.25,35.43,86.37
+226,Professional Sales and Service,United States,112888.67,35.59,86.51
+227,Blue-Ribbon Bike Company,United States,112651.99,35.75,86.65
+228,Exchange Parts Inc.,United States,112448.43,35.91,86.79
+229,Neighborhood Store,Canada,112263.73,36.06,86.93
+230,Central Discount Store,United States,109764.07,36.22,87.07
+231,Some Discount Store,United States,109074.76,36.38,87.2
+232,Painters Bicycle Specialists,United States,107591.67,36.54,87.34
+233,Eighth Bike Store,United States,107115.33,36.69,87.47
+234,Mountain Bike Store,United States,106971.43,36.85,87.6
+235,Helpful Sales and Repair Service,Australia,106761.09,37.01,87.73
+236,Popular Bike Lines,Australia,105590.13,37.17,87.87
+237,Bike Part Wholesalers,Australia,105520.88,37.32,88.0
+238,The Bike Outlet,France,105389.11,37.48,88.13
+239,Cycles Wholesaler & Mfg.,United Kingdom,103282.82,37.64,88.26
+240,Quick Parts and Service,Canada,102230.41,37.8,88.38
+241,Non-Slip Pedal Company,Canada,101871.23,37.95,88.51
+242,Solid Bike Parts,United States,101203.58,38.11,88.64
+243,General Associates,United States,101000.42,38.27,88.76
+244,Remarkable Bike Store,United States,100495.45,38.43,88.89
+245,Metro Sports Equipment,France,99968.71,38.58,89.01
+246,Fasteners & Bolts Outlet,Canada,98367.42,38.74,89.13
+247,Variety Cycling,United Kingdom,97173.42,38.9,89.25
+248,Moderately-Priced Bikes Store,United States,95321.7,39.06,89.37
+249,Fun Toys and Bikes,United States,95228.22,39.21,89.49
+250,Bike World,United States,94534.84,39.37,89.61
+251,Modern Bike Store,United States,94374.0,39.53,89.73
+252,Greater Bike Store,Canada,94372.2,39.69,89.84
+253,Metal Clearing House,Canada,91879.12,39.84,89.96
+254,Weekend Tours,United States,90764.21,40.0,90.07
+255,Superb Sales and Repair,Canada,88724.63,40.16,90.18
+256,Rural Mountain Bike Mart,France,88448.92,40.31,90.29
+257,Wire Baskets and Parts,United States,88310.82,40.47,90.4
+258,Active Transport Inc.,United States,88245.87,40.63,90.51
+259,District Mall,United States,87491.35,40.79,90.62
+260,Clamps & Brackets Co.,United States,87270.15,40.94,90.73
+261,Sample Bike Store,United States,87201.31,41.1,90.84
+262,Principal Bike Company,United States,86197.09,41.26,90.94
+263,Metropolitan Sports Supply,United States,86177.85,41.42,91.05
+264,Official Parts Shop,United States,85647.44,41.57,91.16
+265,A Bike Store,United States,85177.08,41.73,91.26
+266,A Typical Bike Shop,United States,83457.11,41.89,91.37
+267,Sunny Place Bikes,United States,83359.95,42.05,91.47
+268,Big-Time Bike Store,United States,83292.21,42.2,91.57
+269,Small Cycle Store,United States,82846.24,42.36,91.68
+270,Grand Sport Boutique,United States,82135.58,42.52,91.78
+271,Daring Rides,United States,81838.6,42.68,91.88
+272,Unique Bikes,United States,81372.23,42.83,91.98
+273,Suburban Cycle Shop,United States,78538.69,42.99,92.08
+274,Yellow Bicycle Company,United States,77468.59,43.15,92.17
+275,Bike Rims Company,United States,76463.87,43.31,92.27
+276,Reliable Brake Systems,United States,72698.16,43.46,92.36
+277,Wholesale Parts,Canada,71252.82,43.62,92.45
+278,Exotic Bikes,United States,70893.85,43.78,92.54
+279,Cross-Country Riding Supplies,Canada,69150.31,43.94,92.62
+280,Highway Bike Shop,United States,68492.1,44.09,92.71
+281,Small Bike Accessories Shop,United States,68431.08,44.25,92.79
+282,The Bike Mechanics,United States,67941.19,44.41,92.88
+283,Fast Bike Works,Australia,67406.05,44.57,92.96
+284,Manufacturers Inc,United States,66265.51,44.72,93.04
+285,Two-Wheeled Transit Company,Canada,66193.22,44.88,93.13
+286,Cycles Sales and Repair,France,66126.32,45.04,93.21
+287,Metal Processing Company,Canada,65140.39,45.2,93.29
+288,Price-Cutter Discount Bikes,Canada,64700.47,45.35,93.37
+289,Oils and Fluids Warehouse,United Kingdom,62380.12,45.51,93.45
+290,Sixth Bike Store,Canada,61809.13,45.67,93.52
+291,South Bike Company,Canada,61696.56,45.83,93.6
+292,Liquidation Sales,Australia,61620.26,45.98,93.68
+293,Stationary Bikes and Stands,United States,61616.52,46.14,93.75
+294,Cycling Goods,United Kingdom,60927.87,46.3,93.83
+295,One Bike Company,Canada,60761.55,46.46,93.9
+296,General Bike Corporation,Canada,60430.28,46.61,93.98
+297,Distant Inn,United States,60119.32,46.77,94.05
+298,Gasless Cycle Shop,Canada,59958.03,46.93,94.13
+299,Finer Cycle Shop,Canada,59324.5,47.09,94.2
+300,List Price Catalog Company,Australia,59063.89,47.24,94.28
+301,Paints and Solvents Company,United States,58775.07,47.4,94.35
+302,Basic Sports Equipment,United States,58236.07,47.56,94.42
+303,Pedaling Components,Germany,56130.07,47.72,94.49
+304,Leather and Vinyl Manufacturing,United States,55710.7,47.87,94.56
+305,Grease and Oil Products Company,United States,54890.57,48.03,94.63
+306,Community Department Stores,France,54633.66,48.19,94.7
+307,Thrilling Bike Tours,United States,54331.84,48.35,94.76
+308,Lubricant and Grease Suppliers,United States,53376.39,48.5,94.83
+309,Metro Manufacturing,Canada,52301.54,48.66,94.9
+310,Super Sports Store,United States,51803.14,48.82,94.96
+311,Full-Service Bike Store,United States,51648.48,48.98,95.02
+312,Gift and Toy Store,United States,49617.79,49.13,95.09
+313,Standard Bikes,Canada,49438.82,49.29,95.15
+314,Sharp Bikes,Canada,48761.86,49.45,95.21
+315,Wonderful Bikes Inc.,United States,47318.07,49.61,95.27
+316,Machines & Cycles Store,Canada,46616.67,49.76,95.32
+317,Scratch-Resistant Finishes Company,Canada,45769.58,49.92,95.38
+318,Famous Bike Shop,Canada,45502.97,50.08,95.44
+319,Sports Products Store,United States,45287.68,50.24,95.49
+320,Number One Bike Co.,United Kingdom,44990.01,50.39,95.55
+321,Sports Commodities,United States,44945.47,50.55,95.61
+322,This Area Sporting Goods,United States,44568.81,50.71,95.66
+323,Genuine Bike Shop,United States,43911.15,50.87,95.72
+324,Locks Company,United States,43699.1,51.02,95.77
+325,Only Bikes and Accessories,United States,42676.97,51.18,95.82
+326,Activity Center,United States,42650.4,51.34,95.88
+327,Local Hardware Factory,United States,41816.72,51.5,95.93
+328,Wholesale Bikes,United States,41565.95,51.65,95.98
+329,Mechanical Products Ltd.,United States,41195.55,51.81,96.03
+330,Rental Bikes,United States,40581.18,51.97,96.08
+331,First Department Stores,United States,40268.9,52.13,96.13
+332,Bike Goods,United States,40221.1,52.28,96.18
+333,Certified Bicycle Supply,United States,40148.03,52.44,96.23
+334,Racing Supply Distributors,France,39484.32,52.6,96.28
+335,Successful Sales Company,United States,39171.41,52.76,96.33
+336,Plastic Products Manufacturers,Australia,39071.48,52.91,96.38
+337,Racing Toys,United States,38782.5,53.07,96.43
+338,Famous Bike Sales and Service,United States,37289.18,53.23,96.47
+339,Requisite Part Supply,Canada,36649.99,53.39,96.52
+340,Finished Parts Shop,France,35704.75,53.54,96.56
+341,Urban Sports Emporium,Canada,35248.76,53.7,96.61
+342,Finer Sporting Goods,France,34174.92,53.86,96.65
+343,General Department Stores,Canada,34022.17,54.02,96.69
+344,Convenient Bike Shop,United States,32646.32,54.17,96.73
+345,Riverside Company,United States,31960.34,54.33,96.77
+346,Metropolitan Manufacturing,United States,31900.1,54.49,96.81
+347,Discount Tours,United States,31751.78,54.65,96.85
+348,First Supplies,Australia,30845.61,54.8,96.89
+349,Bicycle Exporters,Germany,30648.09,54.96,96.93
+350,Friendly Bike Shop,United States,30353.21,55.12,96.96
+351,Bikes for Kids and Adults,Canada,29651.11,55.28,97.0
+352,The Bicycle Accessories Company,United States,29528.0,55.43,97.04
+353,Quitting Business Distributors,United States,29518.97,55.59,97.08
+354,West Wind Distributors,Germany,29218.36,55.75,97.11
+355,Valley Bicycle Distributors,United States,28933.96,55.91,97.15
+356,Distinctive Store,United States,28783.54,56.06,97.18
+357,Major Amusement Company,France,28485.66,56.22,97.22
+358,Full Sports Supply,France,28198.35,56.38,97.25
+359,Systematic Sales,United States,28016.7,56.54,97.29
+360,Rural Department Store,United States,26844.25,56.69,97.32
+361,Remote Bicycle Specialists,Canada,26778.01,56.85,97.36
+362,Sensible Sports,Australia,26661.63,57.01,97.39
+363,Historic Bicycle Sales,United States,26558.92,57.17,97.42
+364,Nearby Bike Mall,Germany,26427.37,57.32,97.45
+365,Superlative Bikes,United States,25242.53,57.48,97.49
+366,Progressive Sports,United States,25199.5,57.64,97.52
+367,Tandem Sales and Service,Canada,24970.54,57.8,97.55
+368,Sellers of Cycles,United States,24684.15,57.95,97.58
+369,Incomparable Bicycle Store,United States,24342.47,58.11,97.61
+370,Quick Delivery Service,Canada,24236.32,58.27,97.64
+371,Responsible Bike Dealers,United States,23811.26,58.43,97.67
+372,Exceptional Cycle Services,United Kingdom,22606.1,58.58,97.7
+373,Engineered Bike Systems,United States,22523.18,58.74,97.72
+374,Two Wheels Cycle Store,United States,22340.76,58.9,97.75
+375,Exemplary Cycles,United States,22181.73,59.06,97.78
+376,Tachometers and Accessories,United Kingdom,22154.95,59.21,97.81
+377,North Bike Company,Germany,22090.04,59.37,97.84
+378,Client Discount Store,United States,22007.82,59.53,97.86
+379,Leading Bike Distributors,United States,21860.14,59.69,97.89
+380,Professional Cyclists,Canada,21827.42,59.84,97.92
+381,Travel Systems,United States,21339.31,60.0,97.94
+382,Vale Riding Supplies,United States,21287.06,60.16,97.97
+383,Unsurpassed Bikes,United States,21244.54,60.31,98.0
+384,Extreme Toy Store,United States,20510.74,60.47,98.02
+385,Racing Tours,France,20417.26,60.63,98.05
+386,Western Bike Supplies,United States,19957.45,60.79,98.07
+387,Wheel Gallery,United States,19413.99,60.94,98.1
+388,Leisure Activities,Canada,19151.57,61.1,98.12
+389,Tire Exchange,Canada,18779.83,61.26,98.14
+390,Maintenance and Repair for Bicycles,United States,18772.68,61.42,98.17
+391,The Bike Shop,United States,18521.28,61.57,98.19
+392,Best o' Bikes,United States,18520.26,61.73,98.21
+393,Third Bike Store,United States,18400.59,61.89,98.24
+394,Games and Sport Supply Company,United States,18055.39,62.05,98.26
+395,Our Sporting Goods Store,Canada,18030.73,62.2,98.28
+396,Workout Emporium,Canada,18001.72,62.36,98.3
+397,Grown-up Bike Store,United States,17623.3,62.52,98.32
+398,Online Bike Sellers,United States,17582.4,62.68,98.35
+399,Eighty Toy Stores,United States,17433.2,62.83,98.37
+400,Roving Sports,United States,17320.33,62.99,98.39
+401,Selected Distributors,United States,17162.95,63.15,98.41
+402,Curbside Universe,United States,16320.42,63.31,98.43
+403,Vinyl and Plastic Goods Corporation,Canada,16225.01,63.46,98.45
+404,Latest Accessories Sales,United States,16169.89,63.62,98.47
+405,Novelty Bikes,United States,15973.3,63.78,98.49
+406,Nonskid Tire Company,United States,15319.22,63.94,98.51
+407,Cycles and Scooters,United States,15007.28,64.09,98.53
+408,Field Trip Inc,United States,15005.03,64.25,98.55
+409,Village Tours,United States,14603.12,64.41,98.57
+410,Fad Outlet,United States,14378.9,64.57,98.58
+411,Fifth Bike Store,United States,14237.05,64.72,98.6
+412,Coalition Bike Company,United States,14175.72,64.88,98.62
+413,Grand Bicycle Stores,United States,14042.08,65.04,98.64
+414,Tire Company,United States,13657.53,65.2,98.65
+415,Certified Sports Supply,Canada,13427.69,65.35,98.67
+416,Express Bike Services,United Kingdom,13219.94,65.51,98.69
+417,Basic Bike Company,United States,13137.37,65.67,98.7
+418,Producer Goods Clearinghouse,Germany,12795.43,65.83,98.72
+419,Touring Services,United States,12790.08,65.98,98.73
+420,Impervious Paint Company,France,12728.32,66.14,98.75
+421,Tandem Bicycle Store,United States,12634.98,66.3,98.77
+422,Distinctive Cycles Sales & Service,United States,12343.82,66.46,98.78
+423,Very Best Sports Supply,Germany,12240.16,66.61,98.8
+424,Efficient Cycling,Canada,12224.88,66.77,98.81
+425,Big Cycle Mall,United States,12071.31,66.93,98.83
+426,Major Cycling,Canada,12056.24,67.09,98.84
+427,Vehicle Shop,United States,11934.67,67.24,98.86
+428,Professional Containers and Packaging Co.,United States,11739.88,67.4,98.87
+429,Uncompromising Quality Co,Australia,11676.34,67.56,98.89
+430,Recreation Toy Store,France,11652.99,67.72,98.9
+431,Alpine Ski House,United States,11346.88,67.87,98.91
+432,Low Price Cycles,Canada,11277.2,68.03,98.93
+433,Stylish Department Stores,United States,11250.26,68.19,98.94
+434,Friendly Neighborhood Bikes,United States,11142.6,68.35,98.96
+435,Plastic Parts Company,Canada,11138.73,68.5,98.97
+436,Future Bikes,Canada,11038.03,68.66,98.98
+437,Nice Bikes,Canada,11035.82,68.82,99.0
+438,Inexpensive Parts Shop,Australia,10749.35,68.98,99.01
+439,Practical Bike Supply Company,United States,10717.86,69.13,99.02
+440,Outdoor Sporting Goods,United States,10655.43,69.29,99.04
+441,Fitness Hotel,United States,10598.54,69.45,99.05
+442,Cycle Clearance,United States,10355.13,69.61,99.06
+443,Riding Associates,United States,10349.13,69.76,99.08
+444,Family's Favorite Bike Shop,Canada,10237.78,69.92,99.09
+445,Racks and Security Systems,United States,10135.83,70.08,99.1
+446,Racing Partners,Canada,10044.09,70.24,99.11
+447,Orange Bicycle Company,United States,10016.34,70.39,99.13
+448,Town Industries,United States,9969.05,70.55,99.14
+449,Rental Gallery,Australia,9601.97,70.71,99.15
+450,Finer Mart,United States,9530.02,70.87,99.16
+451,Handy Bike Services,United States,9457.81,71.02,99.17
+452,Seaside Bike Works,Australia,9413.35,71.18,99.19
+453,Alternative Vehicles,United States,9127.82,71.34,99.2
+454,Mountain Toy Store,United States,9078.47,71.5,99.21
+455,A Great Bicycle Company,United States,9055.29,71.65,99.22
+456,Social Activities Club,United States,8997.82,71.81,99.23
+457,Retreat Inn,Canada,8917.56,71.97,99.24
+458,Metro Bike Works,United States,8886.48,72.13,99.25
+459,Purchase Mart,United States,8799.13,72.28,99.26
+460,Enterprise Center,Germany,8582.95,72.44,99.28
+461,Tough and Reliable Parts,United States,8537.44,72.6,99.29
+462,Coho Sports,United States,8477.62,72.76,99.3
+463,Reliable Retail Center,Canada,8476.68,72.91,99.31
+464,Unusual Bicycle Company,Australia,8406.47,73.07,99.32
+465,General Industries,Canada,8399.99,73.23,99.33
+466,Simple Bike Parts,United States,8288.76,73.39,99.34
+467,Versatile Sporting Goods Company,Germany,8140.75,73.54,99.35
+468,Instant Cycle Store,France,8075.43,73.7,99.36
+469,Primary Cycle Shop,Germany,7963.93,73.86,99.37
+470,Two Bike Shops,United States,7860.62,74.02,99.38
+471,Associated Bikes,United States,7780.34,74.17,99.39
+472,Bikes for Two,Canada,7777.87,74.33,99.4
+473,More Bikes!,United States,7719.69,74.49,99.41
+474,Nearby Sporting Goods,United Kingdom,7695.7,74.65,99.42
+475,Racing Bike Outlet,United States,7644.0,74.8,99.43
+476,All Seasons Sports Supply,United States,7436.27,74.96,99.44
+477,Twin Cycles,Australia,7337.6,75.12,99.44
+478,Acclaimed Bicycle Company,United States,7300.83,75.28,99.45
+479,Vigorous Sports Store,United Kingdom,7183.58,75.43,99.46
+480,Leisure Clearing House,United Kingdom,7047.6,75.59,99.47
+481,Commendable Bikes,United States,6962.38,75.75,99.48
+482,Countryside Company,United States,6947.53,75.91,99.49
+483,Ideal Components,Australia,6678.11,76.06,99.5
+484,Bicycle Accessories and Kits,United States,6587.38,76.22,99.5
+485,Fleet Bikes,United States,6417.11,76.38,99.51
+486,Local Sales and Rental,United States,6407.89,76.54,99.52
+487,Fast Services,Germany,6369.0,76.69,99.53
+488,Cycle Merchants,Canada,6287.78,76.85,99.54
+489,Sports Store,United Kingdom,6278.42,77.01,99.54
+490,Economy Bikes Company,United States,6221.05,77.17,99.55
+491,Mountain Emporium,United States,6214.26,77.32,99.56
+492,Mechanical Sports Center,United States,6016.31,77.48,99.57
+493,Finish and Sealant Products,United States,5925.79,77.64,99.57
+494,Futuristic Bikes,United States,5776.95,77.8,99.58
+495,Retread Tire Company,United States,5751.62,77.95,99.59
+496,New Bikes Company,United States,5670.23,78.11,99.6
+497,Top Bike Market,Canada,5641.21,78.27,99.6
+498,Extended Tours,United Kingdom,5615.58,78.43,99.61
+499,City Manufacturing,United States,5575.25,78.58,99.62
+500,Bicycle Warehouse Inc.,Germany,5426.79,78.74,99.62
+501,Capital Riding Supplies,Germany,5404.2,78.9,99.63
+502,The New Bike Store,United States,5362.57,79.06,99.64
+503,Retail Toy Store,United States,5291.44,79.21,99.64
+504,Superior Hardware Distributors,United States,5229.21,79.37,99.65
+505,Thrifty Parts and Sales,United States,5227.49,79.53,99.66
+506,Rampart Amusement Company,United Kingdom,5179.81,79.69,99.66
+507,Metropolitan Sales and Rental,United States,5178.61,79.84,99.67
+508,Rural Sales and Service,United States,5146.32,80.0,99.68
+509,Racing Association,United States,5090.47,80.16,99.68
+510,Security Racks and Locks Wholesalers,United States,5040.22,80.31,99.69
+511,World Bike Discount Store,United States,4918.52,80.47,99.69
+512,Family Entertainment Center,United States,4708.49,80.63,99.7
+513,Fitness Toys,Germany,4689.13,80.79,99.71
+514,Exclusive Bicycle Mart,United Kingdom,4680.93,80.94,99.71
+515,Trendy Department Stores,United States,4636.42,81.1,99.72
+516,Fitness Bike Accessories,Australia,4631.07,81.26,99.72
+517,First-Rate Outlet,Canada,4537.64,81.42,99.73
+518,Transport Bikes,United States,4481.48,81.57,99.73
+519,Professional Sporting Goods,United States,4466.83,81.73,99.74
+520,Self-Contained Cycle Parts Company,France,4456.53,81.89,99.75
+521,Bike Products and Accessories,United States,4378.72,82.05,99.75
+522,Global Sports Outlet,Australia,4257.62,82.2,99.76
+523,Demand Distributors,United States,4204.03,82.36,99.76
+524,Cash & Carry Bikes,United States,4008.86,82.52,99.77
+525,Transportation Options,Canada,3975.27,82.68,99.77
+526,Blue Bicycle Company,United States,3922.28,82.83,99.78
+527,Ace Bicycle Supply,France,3749.13,82.99,99.78
+528,Distance Bikes,United States,3611.24,83.15,99.79
+529,Little Bicycle Supply Shop,United States,3560.95,83.31,99.79
+530,Recreation Systems,United States,3554.97,83.46,99.79
+531,Specialty Sports Store,United States,3531.5,83.62,99.8
+532,The Accessories Store,United States,3520.17,83.78,99.8
+533,Economy Center,Canada,3464.17,83.94,99.81
+534,Fitness Discount Store,Australia,3405.07,84.09,99.81
+535,Lots of Bikes Storehouse,United States,3385.37,84.25,99.82
+536,Top of the Line Bikes,Germany,3372.34,84.41,99.82
+537,Quality Bike Sales,Australia,3303.9,84.57,99.82
+538,Outdoor Aerobic Systems Company,United Kingdom,3288.92,84.72,99.83
+539,Second Bike Shop,Australia,3288.92,84.88,99.83
+540,Rustic Bike Store,Germany,3192.37,85.04,99.84
+541,Hobby Store,United States,3048.59,85.2,99.84
+542,Nearest Bike Store,Australia,3009.54,85.35,99.84
+543,All Cycle Shop,United States,3003.2,85.51,99.85
+544,Commuter Bicycle Store,Canada,2999.47,85.67,99.85
+545,Eastward Bike Accessories,Australia,2983.02,85.83,99.86
+546,Two-Seater Bikes,United States,2930.55,85.98,99.86
+547,Expert Sports Store,United States,2917.94,86.14,99.86
+548,Synthetic Materials Manufacturing,United States,2898.74,86.3,99.87
+549,Jumbo Bikes,Australia,2860.88,86.46,99.87
+550,Online Bike Catalog,Australia,2850.5,86.61,99.87
+551,Pedals Warehouse,United States,2845.78,86.77,99.88
+552,Good Toys,United States,2803.98,86.93,99.88
+553,Aerobic Exercise Company,United States,2676.65,87.09,99.88
+554,Eastside Cycle Shop,Australia,2669.11,87.24,99.89
+555,Courteous Bicycle Specialists,Canada,2612.26,87.4,99.89
+556,Summer Sports Place,United States,2518.5,87.56,99.89
+557,Road-Way Mart,United States,2485.7,87.72,99.9
+558,Black Bicycle Company,United States,2472.31,87.87,99.9
+559,Area Sheet Metal Supply,United Kingdom,2446.38,88.03,99.9
+560,Executive Discount Store,United States,2418.82,88.19,99.91
+561,Westside Cycle Store,United States,2414.85,88.35,99.91
+562,Optimal Bikes,United States,2254.78,88.5,99.91
+563,Home Town Bike Store,Canada,2225.33,88.66,99.91
+564,Accessories Network,France,2165.79,88.82,99.92
+565,Channel Outlet,United Kingdom,2157.89,88.98,99.92
+566,Kids and Adults Cycle Shop,Australia,2130.76,89.13,99.92
+567,Wheels Inc.,France,2074.7,89.29,99.92
+568,The Showroom,Canada,2041.07,89.45,99.93
+569,Largest Bike Store,United States,1938.92,89.61,99.93
+570,Endurance Bikes,United States,1893.5,89.76,99.93
+571,Off-Price Bike Center,Germany,1847.06,89.92,99.93
+572,Active Cycling,United States,1805.45,90.08,99.94
+573,Roadway Supplies,United States,1778.43,90.24,99.94
+574,Pedal Systems Company,United States,1772.43,90.39,99.94
+575,Sports Products Store,France,1732.73,90.55,99.94
+576,First Center,France,1718.09,90.71,99.95
+577,Beneficial Exercises and Activities,United States,1714.69,90.87,99.95
+578,Eastside Parts Shop,Canada,1691.88,91.02,99.95
+579,Exercise Center,United States,1625.28,91.18,99.95
+580,Authentic Sales and Service,United Kingdom,1618.39,91.34,99.95
+581,Spoke Manufacturers,United States,1615.22,91.5,99.96
+582,Good Bicycle Store,Germany,1538.17,91.65,99.96
+583,Regional Cycle Shop,Germany,1525.39,91.81,99.96
+584,Fitness Cycling,United States,1524.75,91.97,99.96
+585,Regional Manufacturing,United States,1440.81,92.13,99.96
+586,Central Bicycle Specialists,United Kingdom,1424.49,92.28,99.96
+587,General Riding Supplies,Canada,1399.79,92.44,99.97
+588,Lustrous Paints and Components,Germany,1344.59,92.6,99.97
+589,Recreation Supplies,United States,1295.99,92.76,99.97
+590,Recommended Bicycles,Canada,1294.25,92.91,99.97
+591,Wingtip Toys,United States,1291.79,93.07,99.97
+592,Acceptable Sales & Service,Canada,1258.38,93.23,99.97
+593,Seats and Saddles Company,Canada,1229.46,93.39,99.98
+594,Fitness Department Stores,United States,1220.46,93.54,99.98
+595,Major Sport Suppliers,United States,1146.25,93.7,99.98
+596,Budget Bike Company,United States,1066.45,93.86,99.98
+597,Retirement Activities Association,United States,1060.11,94.02,99.98
+598,Showcase for Cycles,Germany,1029.19,94.17,99.98
+599,Weekend Bike Tours,United States,1020.59,94.33,99.98
+600,Kickstand Sellers,United States,973.67,94.49,99.99
+601,Major Sporting Goods,United States,939.59,94.65,99.99
+602,Road Way Sales and Rental,Canada,758.94,94.8,99.99
+603,One-Piece Handle Bars,United States,722.59,94.96,99.99
+604,The Commissary,Canada,714.51,95.12,99.99
+605,Retail Discount Store,Canada,672.29,95.28,99.99
+606,Online Bike Warehouse,Canada,667.83,95.43,99.99
+607,Active Systems,United States,639.98,95.59,99.99
+608,Neighborhood Bicycle Storehouse,France,560.35,95.75,99.99
+609,Mail Market,United Kingdom,465.9,95.91,99.99
+610,Shipping Specialists,United Kingdom,443.97,96.06,99.99
+611,Parcel Express Delivery Service,United States,419.46,96.22,99.99
+612,Discount Bicycle Specialists,United States,419.46,96.38,99.99
+613,Riding Excursions,United States,419.46,96.54,100.0
+614,Atypical Bike Company,France,381.19,96.69,100.0
+615,Operational Manufacturing,Canada,352.39,96.85,100.0
+616,West Side Mart,United Kingdom,340.15,97.01,100.0
+617,Widget Bicycle Specialists,United States,323.99,97.17,100.0
+618,Sensational Discount Store,United States,323.99,97.32,100.0
+619,Center Cycle Shop,United States,249.54,97.48,100.0
+620,Rambling Tours,Germany,228.58,97.64,100.0
+621,Gear-Shift Bikes Limited,Canada,202.33,97.8,100.0
+622,Major Bicycle Store,Australia,200.05,97.95,100.0
+623,Tubeless Tire Company,United Kingdom,200.05,98.11,100.0
+624,Retail Sporting Goods,United States,183.94,98.27,100.0
+625,Chain and Chain Tool Distributions,United States,165.23,98.43,100.0
+626,The Cycle Store,United States,149.87,98.58,100.0
+627,Imported and Domestic Cycles,United States,149.03,98.74,100.0
+628,Hometown Riding Supplies,Germany,144.0,98.9,100.0
+629,Retail Cycle Shop,United States,91.18,99.06,100.0
+630,Extras Sporting Goods,United States,67.54,99.21,100.0
+631,Essential Bike Works,United Kingdom,59.33,99.37,100.0
+632,Large Bike Shop,Canada,58.07,99.53,100.0
+633,Eleventh Bike Store,United States,57.68,99.69,100.0
+634,Parts Shop,United States,24.29,99.84,100.0
+635,Mobile Outlet,United States,1.37,100.0,100.0

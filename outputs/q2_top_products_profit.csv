@@ -1,0 +1,11 @@
+rnk,product,category,revenue,gross_profit,margin_pct
+1,"Mountain-200 Black, 38",Bikes,4400592.8,872822.12,19.83
+2,"Mountain-200 Black, 42",Bikes,4009494.76,863800.75,21.54
+3,"Mountain-200 Silver, 38",Bikes,3693678.03,829132.41,22.45
+4,"Mountain-200 Black, 46",Bikes,3309673.22,808088.34,24.42
+5,"Mountain-200 Silver, 46",Bikes,3434256.94,793957.25,23.12
+6,"Mountain-200 Silver, 42",Bikes,3438478.86,775989.08,22.57
+7,"Road-150 Red, 48",Bikes,1540803.06,470355.02,30.53
+8,"Road-150 Red, 62",Bikes,1769096.69,466320.17,26.36
+9,"Road-150 Red, 52",Bikes,1415563.61,421110.87,29.75
+10,"Road-150 Red, 56",Bikes,1847818.63,406079.28,21.98

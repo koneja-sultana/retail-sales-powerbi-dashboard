@@ -1,0 +1,13 @@
+country,channel,revenue,share_of_country_pct
+Australia,Internet,9061000.58,85.0
+Australia,Reseller,1594335.38,15.0
+Canada,Internet,1977844.86,12.1
+Canada,Reseller,14377925.6,87.9
+France,Internet,2644017.71,36.5
+France,Reseller,4607537.93,63.5
+Germany,Internet,2894312.34,59.3
+Germany,Reseller,1983988.04,40.7
+United Kingdom,Internet,3391712.21,44.2
+United Kingdom,Reseller,4279008.83,55.8
+United States,Internet,9389789.51,14.9
+United States,Reseller,53607801.21,85.1

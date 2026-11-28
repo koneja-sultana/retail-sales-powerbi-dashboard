@@ -1,0 +1,11 @@
+rnk,product,category,revenue,gross_profit,margin_pct
+1,"Sport-100 Helmet, Red",Accessories,157772.4,75188.33,47.66
+2,"Sport-100 Helmet, Black",Accessories,160869.52,74730.15,46.45
+3,Hydration Pack - 70 oz.,Accessories,105826.42,49042.86,46.34
+4,"Sport-100 Helmet, Blue",Accessories,165406.62,76488.25,46.24
+5,Hitch Rack - 4-Bike,Accessories,237096.16,95006.08,40.07
+6,"Women's Mountain Shorts, L",Clothing,136774.02,51858.1,37.92
+7,"Women's Mountain Shorts, S",Clothing,137164.13,50887.04,37.1
+8,"Classic Vest, S",Clothing,156398.07,55536.07,35.51
+9,"Road-150 Red, 48",Bikes,1540803.06,470355.02,30.53
+10,"Road-150 Red, 52",Bikes,1415563.61,421110.87,29.75

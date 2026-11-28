@@ -1,0 +1,21 @@
+entity,decile,entities,revenue,share_pct
+Internet customer,1,1849,11826490.37,40.3
+Internet customer,2,1849,7672381.38,26.1
+Internet customer,3,1849,4918132.22,16.8
+Internet customer,4,1849,3089231.08,10.5
+Internet customer,5,1848,1279791.63,4.4
+Internet customer,6,1848,256051.02,0.9
+Internet customer,7,1848,140617.48,0.5
+Internet customer,8,1848,94705.75,0.3
+Internet customer,9,1848,60263.67,0.2
+Internet customer,10,1848,21012.61,0.1
+Reseller,1,64,34731541.43,43.2
+Reseller,2,64,19173967.18,23.8
+Reseller,3,64,11331807.75,14.1
+Reseller,4,64,7401581.25,9.2
+Reseller,5,64,4232032.48,5.3
+Reseller,6,63,1967508.9,2.4
+Reseller,7,63,899517.02,1.1
+Reseller,8,63,456866.02,0.6
+Reseller,9,63,204625.11,0.3
+Reseller,10,63,51149.85,0.1

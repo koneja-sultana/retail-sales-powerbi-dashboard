@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+# Raw file is ~14 MB so it is committed. Ignore anything larger you add later.
+data/raw/*.zip
+*.duckdb
